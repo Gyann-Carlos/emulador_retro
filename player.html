@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Player SNES</title>
+    <style>
+        body { margin: 0; padding: 0; background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        canvas { border: 2px solid #fff; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+    </style>
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <script src="https://cdn.emulatorjs.org/stable/data/emulator.min.js"></script>
+    <script>
+        const romFile = localStorage.getItem('selectedRom');
+        if(romFile) {
+            // Lógica para iniciar emulador com ROM via URL ou blob
+            console.log('ROM carregada:', romFile);
+        }
+    </script>
+</body>
+</html>

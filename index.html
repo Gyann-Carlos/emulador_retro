@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Emulador Retro - Super Nintendo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="assets/snes-logo.png" alt="SNES Logo" class="logo" onerror="this.style.display='none'">
+            <h1>🎮 Emulador Retro - Super Nintendo 🕹️</h1>
+            <p>Carregue sua ROM .sfc ou .smc e jogue direto no navegador!</p>
+        </header>
+
+        <div class="upload-area" id="uploadArea">
+            <p>📂 Clique ou arraste sua ROM aqui</p>
+            <input type="file" id="romInput" accept=".sfc,.smc,.zip">
+        </div>
+
+        <div id="gameInfo" class="game-info" style="display: none;">
+            <h3>Jogo carregado: <span id="romName"></span></h3>
+            <button id="startGameBtn" class="btn-play">▶ Jogar agora</button>
+        </div>
+
+        <div class="emulator-container" style="display: none;" id="emulatorContainer">
+            <canvas id="canvas"></canvas>
+            <div class="controls">
+                <button id="fullscreenBtn">⛶ Tela cheia</button>
+                <button id="resetBtn">🔄 Reset</button>
+                <button id="loadAnotherBtn">📀 Carregar outra ROM</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Compatível com jogos .sfc, .smc e .zip | Emulador baseado em EmulatorJS</p>
+        </footer>
+    </div>
+
+    <!-- Importando EmulatorJS -->
+    <script src="https://cdn.emulatorjs.org/stable/data/emulator.min.js"></script>
+    <script src="js/emulador.js"></script>
+</body>
+</html>

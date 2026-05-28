@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #1e1e2f, #2a2a3a);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 20px auto;
+    text-align: center;
+    background: rgba(0,0,0,0.7);
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    backdrop-filter: blur(5px);
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2rem;
+    text-shadow: 3px 3px 0 #ff4444;
+    letter-spacing: 2px;
+}
+
+.upload-area {
+    border: 3px dashed #ffaa44;
+    padding: 40px;
+    margin: 20px 0;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    background: rgba(255,170,68,0.2);
+    border-color: #ffcc66;
+}
+
+.game-info {
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.btn-play {
+    background: #44ff44;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.btn-play:hover {
+    background: #88ff88;
+    transform: scale(1.05);
+}
+
+.emulator-container {
+    margin-top: 20px;
+}
+
+#canvas {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    background: #000;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    margin: 0 auto;
+    display: block;
+}
+
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.controls button {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+
+.controls button:hover {
+    background: #ffaa44;
+    color: #000;
+    transform: translateY(-2px);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+    h1 { font-size: 1.4rem; }
+    .upload-area { padding: 20px; }
+    .btn-play { padding: 8px 20px; font-size: 1rem; }
+}
